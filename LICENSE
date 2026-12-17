@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2024 frymanofer
+Copyright (c) 2024 SyteMLLabs Sàrl (DaVoice)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -27,3 +27,11 @@ SCOPE NOTICE
 This MIT License applies only to the original source code in this repository.
 Models, voice assets, dependencies, and other third-party materials are
 excluded and remain subject to their own terms. See MODEL_NOTICES.md.
+
+---------------------------------------------------------------------------
+The MIT license above covers the example source code only. It does not cover
+the DaVoice models, voices, voice embeddings, runtime files or other DaVoice
+assets, which are proprietary to SyteMLLabs Sàrl (DaVoice) and may be used only under a
+license from SyteMLLabs Sàrl (DaVoice). Do not extract, reverse engineer, decompile, modify,
+repackage or redistribute them, or use them to train or create derivative
+models or voices. See MODEL_NOTICES.md. Contact: info@davoice.io

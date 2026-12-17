@@ -1,0 +1,24 @@
+DaVoice Model License Notice
+Copyright (c) 2026 SyteMLLabs Sàrl (DaVoice). All rights reserved.
+
+The files in this folder (DaVoice wake word models, text-to-speech voices, audio feature and voice
+activity models, and related assets, including layer1.dm and the wake word
+.dm files) are proprietary to SyteMLLabs Sàrl (DaVoice). They are included only to run this DaVoice
+example. The MIT license of the example code does not apply to them.
+
+No license is granted by making these files available for download. They may
+be used only under a license from SyteMLLabs Sàrl (DaVoice): a valid DaVoice license key for
+evaluation, and a written commercial agreement with SyteMLLabs Sàrl (DaVoice) for any
+commercial or production use.
+
+You may not:
+  - copy, host, mirror or redistribute these files outside this example, or
+    link to them from other websites or applications;
+  - extract, reverse engineer, decompile, disassemble, decrypt, modify or
+    repackage them;
+  - use them, or their outputs, to train or create other models;
+  - use them outside the DaVoice software they are made for, or without a
+    valid DaVoice license.
+
+To license DaVoice wake words and voice AI for your product:
+https://davoice.io/contact-us or info@davoice.io

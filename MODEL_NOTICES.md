@@ -2,7 +2,8 @@
 
 The application source code is MIT-licensed.
 
-The included models, voice embeddings, and related assets are provided for
+The included models, voices, voice embeddings, and related assets are proprietary to
+SyteMLLabs Sàrl (DaVoice). They are provided for
 evaluation, local testing, experimentation, and non-commercial proof-of-concept
 applications based on this example.
 
